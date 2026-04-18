@@ -1,0 +1,1732 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Guilherme Fernando — Franqueado Emive RJ | Segurança Eletrônica 24h</title>
+<meta name="description" content="Proteção 24h para residências, condomínios e empresas no Rio de Janeiro. Franqueado Oficial Emive — Guilherme Fernando. Solicite seu orçamento com 50% OFF na instalação.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0A0A0A;
+    --bg-2: #121212;
+    --bg-3: #1A1A1A;
+    --ink: #F5F5F5;
+    --ink-2: #B8B8B8;
+    --ink-3: #6E6E6E;
+    --brand: #FFC107;
+    --brand-2: #FFDA4A;
+    --danger: #FF3B30;
+    --line: rgba(255,255,255,0.08);
+    --line-2: rgba(255,255,255,0.14);
+  }
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: 'DM Sans', system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; text-decoration: none; }
+  button { font: inherit; cursor: pointer; border: 0; background: none; color: inherit; }
+
+  /* ——— tipografia display ——— */
+  .display {
+    font-family: 'Bebas Neue', 'DM Sans', sans-serif;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    line-height: 0.92;
+    text-transform: uppercase;
+  }
+  .eyebrow {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--brand);
+    font-weight: 500;
+  }
+
+  /* ——— layout base ——— */
+  .wrap { width: 100%; max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+  section { position: relative; }
+
+  /* ——— grid tech pattern ——— */
+  .grid-bg {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size: 60px 60px;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 75%);
+    pointer-events: none;
+    opacity: 0.5;
+  }
+
+  /* ——— nav ——— */
+  .nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 80;
+    padding: 18px 24px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(10,10,10,0.65);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+    transition: padding .25s ease;
+  }
+  .nav.scrolled { padding: 12px 24px; }
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .nav-logo-mark {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px; line-height: 1;
+    background: var(--brand);
+    color: #000;
+    padding: 6px 10px 4px;
+    border-radius: 4px;
+    letter-spacing: 0.02em;
+    box-shadow: 0 0 0 1px rgba(0,0,0,0.3) inset, 0 4px 20px rgba(255,193,7,0.25);
+  }
+  .nav-logo-sub {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px; color: var(--ink-2);
+    letter-spacing: 0.18em; text-transform: uppercase;
+    line-height: 1.2;
+  }
+  .nav-logo-sub span { color: var(--brand); }
+  .nav-cta {
+    background: var(--brand);
+    color: #000;
+    padding: 12px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.01em;
+    transition: transform .2s ease, background .2s ease, box-shadow .25s ease;
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .nav-cta:hover { transform: translateY(-1px); background: var(--brand-2); box-shadow: 0 8px 30px rgba(255,193,7,0.35); }
+  .nav-cta-mobile-icon { display: none; }
+
+  /* ——— HERO ——— */
+  .hero {
+    min-height: 100vh;
+    padding: 140px 0 80px;
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(ellipse 60% 50% at 80% 40%, rgba(255,193,7,0.08), transparent 60%),
+      radial-gradient(ellipse 70% 60% at 20% 70%, rgba(255,193,7,0.04), transparent 60%),
+      var(--bg);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .hero-eyebrow {
+    display: inline-flex; align-items: center; gap: 10px;
+    padding: 8px 16px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    background: rgba(255,255,255,0.02);
+    margin-bottom: 28px;
+  }
+  .hero-eyebrow-dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--brand);
+    box-shadow: 0 0 12px var(--brand);
+    animation: pulse 2s ease-in-out infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.5; transform: scale(1.4); }
+  }
+  .hero h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(56px, 8.5vw, 124px);
+    line-height: 0.88;
+    letter-spacing: -0.005em;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+  }
+  .hero h1 .yellow { color: var(--brand); }
+  .hero h1 .outline {
+    -webkit-text-stroke: 1.5px var(--ink);
+    color: transparent;
+  }
+  .hero-sub {
+    font-size: 19px;
+    color: var(--ink-2);
+    max-width: 560px;
+    margin-bottom: 40px;
+    line-height: 1.55;
+  }
+  .hero-sub strong { color: var(--ink); font-weight: 500; }
+  .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; align-items: center; }
+  .btn-primary {
+    background: var(--brand);
+    color: #000;
+    padding: 18px 32px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+    transition: all .25s ease;
+    display: inline-flex; align-items: center; gap: 10px;
+    text-transform: uppercase;
+  }
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 40px rgba(255,193,7,0.4);
+    background: var(--brand-2);
+  }
+  .btn-primary svg { transition: transform .25s ease; }
+  .btn-primary:hover svg { transform: translateX(4px); }
+  .btn-ghost {
+    color: var(--ink);
+    padding: 18px 24px;
+    font-weight: 500;
+    font-size: 14px;
+    display: inline-flex; align-items: center; gap: 10px;
+    border: 1px solid var(--line-2);
+    border-radius: 999px;
+    transition: border-color .2s ease, background .2s ease;
+  }
+  .btn-ghost:hover { border-color: var(--ink); background: rgba(255,255,255,0.03); }
+
+  .hero-visual {
+    position: relative;
+    aspect-ratio: 3/4;
+    border-radius: 20px;
+    overflow: hidden;
+    background:
+      linear-gradient(180deg, transparent 0%, rgba(10,10,10,0.9) 100%),
+      #222;
+    border: 1px solid var(--line-2);
+  }
+  .hero-visual img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    filter: grayscale(0.1) contrast(1.05);
+  }
+  .hero-visual-badge {
+    position: absolute;
+    left: 20px; bottom: 20px; right: 20px;
+    padding: 18px 20px;
+    background: rgba(10,10,10,0.85);
+    backdrop-filter: blur(14px);
+    border-radius: 12px;
+    border: 1px solid var(--line-2);
+  }
+  .hero-visual-badge-label {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--brand);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .hero-visual-badge-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    margin-bottom: 2px;
+  }
+  .hero-visual-badge-role {
+    font-size: 13px;
+    color: var(--ink-2);
+  }
+  .hero-visual::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      linear-gradient(180deg, transparent 60%, rgba(10,10,10,0.6) 100%);
+    pointer-events: none;
+  }
+  .scan-line {
+    position: absolute; left: 0; right: 0; top: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--brand), transparent);
+    animation: scan 4s linear infinite;
+    z-index: 2;
+    opacity: 0.7;
+  }
+  @keyframes scan {
+    0% { transform: translateY(0); }
+    100% { transform: translateY(calc(100% * 100)); }
+  }
+  .hero-corner {
+    position: absolute;
+    width: 28px; height: 28px;
+    border-color: var(--brand);
+    border-style: solid;
+    z-index: 3;
+  }
+  .hero-corner.tl { top: 14px; left: 14px; border-width: 2px 0 0 2px; }
+  .hero-corner.tr { top: 14px; right: 14px; border-width: 2px 2px 0 0; }
+  .hero-corner.bl { bottom: 14px; left: 14px; border-width: 0 0 2px 2px; }
+  .hero-corner.br { bottom: 14px; right: 14px; border-width: 0 2px 2px 0; }
+
+  /* ——— STATS ——— */
+  .stats {
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+    padding: 56px 0;
+    background: var(--bg-2);
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+  }
+  .stat { position: relative; padding-left: 24px; border-left: 2px solid var(--brand); }
+  .stat-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(44px, 5vw, 64px);
+    line-height: 1;
+    letter-spacing: -0.01em;
+  }
+  .stat-num .plus { color: var(--brand); }
+  .stat-label {
+    font-size: 13px; color: var(--ink-2);
+    margin-top: 8px;
+    max-width: 180px;
+  }
+
+  /* ——— SECTION HEADER ——— */
+  .section-head { margin-bottom: 56px; max-width: 720px; }
+  .section-head .eyebrow { margin-bottom: 14px; display: block; }
+  .section-head h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(42px, 5.5vw, 76px);
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+  }
+  .section-head h2 .yellow { color: var(--brand); }
+  .section-head p { color: var(--ink-2); font-size: 17px; margin-top: 20px; max-width: 600px; }
+
+  /* ——— SOLUÇÕES ——— */
+  .solutions { padding: 120px 0; position: relative; }
+  .sol-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+  .sol-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 32px 28px 28px;
+    position: relative;
+    overflow: hidden;
+    transition: transform .3s ease, border-color .3s ease, background .3s ease;
+    min-height: 340px;
+    display: flex; flex-direction: column;
+    cursor: pointer;
+  }
+  .sol-card:hover {
+    transform: translateY(-6px);
+    border-color: var(--brand);
+    background: var(--bg-3);
+  }
+  .sol-card::before {
+    content: '';
+    position: absolute; top: 0; left: 0; right: 0;
+    height: 2px;
+    background: var(--brand);
+    transform: scaleX(0); transform-origin: left;
+    transition: transform .35s ease;
+  }
+  .sol-card:hover::before { transform: scaleX(1); }
+  .sol-num {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--ink-3);
+    margin-bottom: 28px;
+  }
+  .sol-icon {
+    width: 44px; height: 44px;
+    display: flex; align-items: center; justify-content: center;
+    color: var(--brand);
+    margin-bottom: 24px;
+  }
+  .sol-icon svg { width: 100%; height: 100%; }
+  .sol-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+    margin-bottom: 10px;
+    line-height: 1.05;
+    text-transform: uppercase;
+  }
+  .sol-card p {
+    font-size: 14px; color: var(--ink-2);
+    line-height: 1.55;
+    flex-grow: 1;
+  }
+  .sol-card-tag {
+    position: absolute;
+    top: 20px; right: 20px;
+    background: var(--brand);
+    color: #000;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 9px;
+    letter-spacing: 0.15em;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-weight: 500;
+  }
+
+  /* ——— TOTEM / SMART VISION (showcase) ——— */
+  .showcase {
+    padding: 120px 0;
+    background: var(--bg-2);
+    position: relative;
+    overflow: hidden;
+  }
+  .showcase::before {
+    content: '';
+    position: absolute;
+    top: -200px; right: -200px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(255,193,7,0.1), transparent 70%);
+    pointer-events: none;
+  }
+  .show-lead {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 80px;
+    align-items: center;
+    margin-bottom: 80px;
+  }
+  .show-lead-image {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--line-2);
+    aspect-ratio: 4/5;
+  }
+  .show-lead-image img { width: 100%; height: 100%; object-fit: cover; }
+  .show-lead h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(42px, 5.5vw, 76px);
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+  .show-lead h2 .yellow { color: var(--brand); }
+  .show-lead p {
+    color: var(--ink-2);
+    font-size: 17px;
+    margin-bottom: 24px;
+    line-height: 1.6;
+  }
+  .show-features { list-style: none; margin-top: 28px; }
+  .show-features li {
+    padding: 16px 0;
+    border-top: 1px solid var(--line);
+    display: flex; align-items: flex-start; gap: 16px;
+    font-size: 15px;
+  }
+  .show-features li:last-child { border-bottom: 1px solid var(--line); }
+  .show-features li .dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--brand); flex-shrink: 0;
+    margin-top: 8px;
+  }
+  .show-features li strong {
+    display: block;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 20px; letter-spacing: 0.01em;
+    margin-bottom: 4px;
+    font-weight: 400;
+    text-transform: uppercase;
+  }
+  .show-features li span {
+    color: var(--ink-2); font-size: 14px;
+  }
+
+  /* heatmap tiles */
+  .heatmap-row {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .heatmap-tile {
+    position: relative;
+    border-radius: 14px; overflow: hidden;
+    border: 1px solid var(--line-2);
+    aspect-ratio: 4/5;
+  }
+  .heatmap-tile img { width: 100%; height: 100%; object-fit: cover; }
+
+  /* ——— TOTENS INSTALADOS ——— */
+  .totens-real { padding: 120px 0; }
+  .totens-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  .totem-card {
+    position: relative;
+    border-radius: 16px;
+    overflow: hidden;
+    aspect-ratio: 3/4;
+    border: 1px solid var(--line);
+  }
+  .totem-card img {
+    width: 100%; height: 100%; object-fit: cover;
+    transition: transform .6s ease;
+  }
+  .totem-card:hover img { transform: scale(1.05); }
+  .totem-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, transparent 40%, rgba(0,0,0,0.85) 100%);
+    display: flex; align-items: flex-end;
+    padding: 24px;
+  }
+  .totem-card-text {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  .totem-card-text small {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    color: var(--brand);
+    margin-bottom: 6px;
+    font-weight: 500;
+  }
+
+  /* ——— IA / PREVENÇÃO ——— */
+  .ia-section {
+    padding: 120px 0;
+    background: var(--bg-2);
+    position: relative;
+  }
+  .ia-wrap {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .ia-image {
+    position: relative;
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--line-2);
+    aspect-ratio: 4/5;
+  }
+  .ia-image img { width: 100%; height: 100%; object-fit: cover; }
+  .ia-content h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(42px, 5.2vw, 70px);
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+  .ia-content h2 .yellow { color: var(--brand); }
+  .ia-content p { color: var(--ink-2); font-size: 17px; margin-bottom: 32px; line-height: 1.6; }
+  .ia-kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  .ia-kpi {
+    padding: 22px;
+    background: var(--bg-3);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+  }
+  .ia-kpi-num {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 40px;
+    line-height: 1;
+    color: var(--brand);
+    margin-bottom: 6px;
+  }
+  .ia-kpi-label { font-size: 13px; color: var(--ink-2); line-height: 1.4; }
+
+  /* ——— APP ——— */
+  .app-section { padding: 120px 0; }
+  .app-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .app-image {
+    border-radius: 18px;
+    overflow: hidden;
+    border: 1px solid var(--line);
+    background: var(--bg-3);
+    padding: 20px;
+  }
+  .app-image img { width: 100%; height: auto; object-fit: contain; border-radius: 10px; }
+  .app-content h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(42px, 5.2vw, 70px);
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+    margin-bottom: 24px;
+    text-transform: uppercase;
+  }
+  .app-content h2 .yellow { color: var(--brand); }
+  .app-content p { color: var(--ink-2); font-size: 17px; margin-bottom: 32px; }
+  .app-bullets { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .app-bullets li {
+    display: flex; align-items: center; gap: 14px;
+    padding: 16px 20px;
+    background: var(--bg-2);
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    font-size: 15px;
+  }
+  .app-bullets li svg {
+    flex-shrink: 0; color: var(--brand);
+  }
+
+  /* ——— FRANQUEADO ——— */
+  .owner-section {
+    padding: 120px 0;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-2) 100%);
+    position: relative; overflow: hidden;
+  }
+  .owner-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    gap: 60px;
+    align-items: center;
+  }
+  .owner-image {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid var(--line-2);
+    aspect-ratio: 3/4;
+  }
+  .owner-image img { width: 100%; height: 100%; object-fit: cover; }
+  .owner-image::before {
+    content: ''; position: absolute; inset: 0;
+    background: linear-gradient(180deg, transparent 60%, rgba(10,10,10,0.7) 100%);
+    z-index: 1;
+  }
+  .owner-image-tag {
+    position: absolute; left: 20px; bottom: 20px; z-index: 2;
+    background: var(--brand); color: #000;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px; letter-spacing: 0.15em;
+    padding: 8px 14px; border-radius: 6px;
+    font-weight: 500;
+    text-transform: uppercase;
+  }
+  .owner-quote-mark {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 140px;
+    line-height: 0.5;
+    color: var(--brand);
+    margin-bottom: 20px;
+    opacity: 0.9;
+  }
+  .owner-content h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 4.5vw, 58px);
+    line-height: 0.95;
+    margin-bottom: 28px;
+    letter-spacing: -0.005em;
+    text-transform: uppercase;
+  }
+  .owner-content p {
+    color: var(--ink-2);
+    font-size: 18px;
+    line-height: 1.65;
+    margin-bottom: 20px;
+  }
+  .owner-signature {
+    margin-top: 36px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line-2);
+  }
+  .owner-signature-name {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+  }
+  .owner-signature-role {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--brand);
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  /* ——— FORM ——— */
+  .form-section {
+    padding: 120px 0;
+    background: var(--bg);
+    position: relative;
+    overflow: hidden;
+  }
+  .form-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse 50% 40% at 50% 30%, rgba(255,193,7,0.08), transparent 60%);
+    pointer-events: none;
+  }
+  .form-container {
+    max-width: 720px;
+    margin: 0 auto;
+    position: relative;
+  }
+  .form-header { text-align: center; margin-bottom: 40px; }
+  .form-header .eyebrow { margin-bottom: 14px; }
+  .form-header h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 5vw, 62px);
+    line-height: 0.95;
+    letter-spacing: -0.005em;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+  }
+  .form-header h2 .yellow { color: var(--brand); }
+  .form-header p { color: var(--ink-2); font-size: 16px; max-width: 520px; margin: 0 auto; }
+
+  .form-card {
+    background: var(--bg-2);
+    border: 1px solid var(--line-2);
+    border-radius: 20px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .progress-wrap { margin-bottom: 36px; }
+  .progress-labels {
+    display: flex; justify-content: space-between;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    color: var(--ink-2);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+  .progress-labels .done { color: var(--brand); }
+  .progress-bar {
+    height: 4px;
+    background: var(--line);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, var(--brand), var(--brand-2));
+    width: 0%;
+    transition: width .45s cubic-bezier(.22,.9,.3,1);
+    box-shadow: 0 0 14px rgba(255,193,7,0.4);
+  }
+
+  .step { display: none; }
+  .step.active { display: block; animation: stepIn .4s ease; }
+  @keyframes stepIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  .step h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(28px, 3.2vw, 40px);
+    line-height: 1;
+    letter-spacing: 0.005em;
+    margin-bottom: 12px;
+    text-align: center;
+    text-transform: uppercase;
+  }
+  .step h3 .yellow { color: var(--brand); }
+  .step-sub {
+    text-align: center;
+    color: var(--ink-2);
+    font-size: 15px;
+    margin-bottom: 32px;
+  }
+
+  .input-group {
+    background: var(--bg-3);
+    border: 1px solid var(--line-2);
+    border-radius: 14px;
+    padding: 4px 20px;
+    display: flex; align-items: center; gap: 14px;
+    transition: border-color .2s ease;
+  }
+  .input-group:focus-within { border-color: var(--brand); }
+  .input-group svg { color: var(--ink-2); flex-shrink: 0; }
+  .input-group input, .input-group select {
+    flex: 1;
+    padding: 20px 0;
+    background: none;
+    border: 0;
+    font: inherit;
+    font-size: 16px;
+    color: var(--ink);
+    outline: none;
+    width: 100%;
+  }
+  .input-group input::placeholder { color: var(--ink-3); }
+  .input-group select {
+    cursor: pointer;
+    appearance: none;
+    padding-right: 30px;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8' fill='none'><path d='M1 1.5L6 6.5L11 1.5' stroke='%23B8B8B8' stroke-width='1.5'/></svg>");
+    background-repeat: no-repeat;
+    background-position: right 0 center;
+  }
+  .input-group select option { background: var(--bg-2); color: var(--ink); }
+  .input-stack { display: flex; flex-direction: column; gap: 14px; }
+
+  /* tipo propriedade */
+  .type-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .type-card {
+    background: var(--bg-3);
+    border: 1.5px solid var(--line-2);
+    border-radius: 14px;
+    padding: 32px 16px;
+    text-align: center;
+    cursor: pointer;
+    transition: all .22s ease;
+    color: var(--ink);
+  }
+  .type-card:hover {
+    border-color: var(--brand);
+    background: rgba(255,193,7,0.04);
+    transform: translateY(-2px);
+  }
+  .type-card.selected {
+    border-color: var(--brand);
+    background: rgba(255,193,7,0.08);
+    box-shadow: 0 0 0 1px var(--brand) inset, 0 8px 28px rgba(255,193,7,0.15);
+  }
+  .type-card svg {
+    width: 44px; height: 44px;
+    color: var(--ink);
+    margin: 0 auto 16px;
+  }
+  .type-card.selected svg { color: var(--brand); }
+  .type-card-label {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 22px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+  }
+
+  .form-actions {
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 16px;
+    margin-top: 28px;
+  }
+  .form-back {
+    font-size: 14px;
+    color: var(--ink-2);
+    padding: 14px 8px;
+    transition: color .15s;
+  }
+  .form-back:hover { color: var(--brand); }
+  .form-back:disabled { opacity: 0; pointer-events: none; }
+  .form-next {
+    flex: 1;
+    max-width: 280px;
+    background: var(--brand);
+    color: #000;
+    padding: 18px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 15px;
+    letter-spacing: 0.01em;
+    text-transform: uppercase;
+    transition: all .2s ease;
+  }
+  .form-next:hover:not(:disabled) {
+    background: var(--brand-2);
+    transform: translateY(-1px);
+    box-shadow: 0 10px 30px rgba(255,193,7,0.3);
+  }
+  .form-next:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+  }
+  .input-error {
+    color: var(--danger);
+    font-size: 13px;
+    margin-top: 8px;
+    min-height: 18px;
+  }
+
+  /* tela final */
+  .success {
+    text-align: center;
+    padding: 24px 10px;
+  }
+  .success-tag {
+    display: inline-block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--brand);
+    padding: 8px 18px;
+    border: 1px solid var(--brand);
+    border-radius: 999px;
+    margin-bottom: 28px;
+    text-transform: uppercase;
+  }
+  .success-headline {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(36px, 4.5vw, 56px);
+    line-height: 0.95;
+    margin-bottom: 6px;
+    text-transform: uppercase;
+  }
+  .success-off {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(90px, 14vw, 180px);
+    line-height: 1;
+    color: var(--brand);
+    letter-spacing: -0.02em;
+    margin: 8px 0 4px;
+    position: relative;
+    display: inline-block;
+  }
+  .success-off::after {
+    content: 'OFF';
+    position: absolute;
+    font-size: 0.28em;
+    color: var(--ink);
+    top: 60%;
+    right: -46px;
+    letter-spacing: 0.05em;
+  }
+  .success-desc {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: clamp(18px, 2vw, 24px);
+    letter-spacing: 0.03em;
+    color: var(--ink);
+    margin-bottom: 28px;
+    text-transform: uppercase;
+  }
+  .success-text {
+    color: var(--ink-2); font-size: 15px;
+    max-width: 440px; margin: 0 auto 32px;
+    line-height: 1.6;
+  }
+  .success-phone {
+    display: flex; align-items: center; justify-content: center; gap: 12px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.02em;
+    margin-bottom: 20px;
+    color: var(--ink);
+  }
+  .success-phone svg { color: var(--brand); }
+  .success-cta {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: var(--brand);
+    color: #000;
+    padding: 22px 40px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    transition: all .25s ease;
+    box-shadow: 0 0 0 rgba(255,193,7,0.4);
+    animation: ctaPulse 2.4s ease-in-out infinite;
+  }
+  .success-cta:hover {
+    transform: translateY(-2px);
+    background: var(--brand-2);
+    box-shadow: 0 12px 36px rgba(255,193,7,0.45);
+  }
+  @keyframes ctaPulse {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(255,193,7,0.45); }
+    50% { box-shadow: 0 0 0 18px rgba(255,193,7,0); }
+  }
+
+  /* ——— FOOTER ——— */
+  footer {
+    background: #060606;
+    padding: 80px 0 32px;
+    border-top: 1px solid var(--line);
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr 1fr 1fr;
+    gap: 40px;
+    margin-bottom: 40px;
+  }
+  .footer-brand .nav-logo { margin-bottom: 20px; }
+  .footer-brand p {
+    font-size: 14px; color: var(--ink-2);
+    line-height: 1.6;
+    max-width: 320px;
+  }
+  .footer-col h4 {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--ink-3);
+    margin-bottom: 18px;
+    text-transform: uppercase;
+    font-weight: 500;
+  }
+  .footer-col ul { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+  .footer-col a {
+    font-size: 14px;
+    color: var(--ink-2);
+    transition: color .15s ease;
+  }
+  .footer-col a:hover { color: var(--brand); }
+  .footer-bottom {
+    padding-top: 28px;
+    border-top: 1px solid var(--line);
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 12px;
+    color: var(--ink-3);
+    gap: 20px; flex-wrap: wrap;
+  }
+
+  /* ——— WhatsApp Float ——— */
+  .wa-float {
+    position: fixed;
+    right: 22px; bottom: 22px;
+    z-index: 90;
+    width: 60px; height: 60px;
+    background: #25D366;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    color: #fff;
+    box-shadow: 0 8px 28px rgba(37, 211, 102, 0.5);
+    transition: transform .25s ease;
+    animation: waFloat 3.5s ease-in-out infinite;
+  }
+  .wa-float::before {
+    content: '';
+    position: absolute; inset: 0; border-radius: 50%;
+    background: #25D366;
+    animation: waPulse 2.2s ease-out infinite;
+    z-index: -1;
+  }
+  .wa-float:hover { transform: scale(1.08); }
+  @keyframes waFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  @keyframes waPulse {
+    0% { transform: scale(1); opacity: 0.6; }
+    100% { transform: scale(1.6); opacity: 0; }
+  }
+
+  /* ——— RESPONSIVE ——— */
+  @media (max-width: 960px) {
+    .hero { padding: 120px 0 60px; }
+    .hero-grid { grid-template-columns: 1fr; gap: 48px; }
+    .hero-visual { max-width: 420px; margin: 0 auto; }
+    .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 30px; }
+    .sol-grid { grid-template-columns: repeat(2, 1fr); }
+    .show-lead { grid-template-columns: 1fr; gap: 40px; }
+    .totens-grid { grid-template-columns: 1fr; }
+    .ia-wrap, .app-wrap, .owner-wrap { grid-template-columns: 1fr; gap: 40px; }
+    .ia-image, .owner-image { max-width: 500px; margin: 0 auto; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 30px; }
+  }
+  @media (max-width: 640px) {
+    .wrap { padding: 0 20px; }
+    .nav { padding: 14px 20px; }
+    .nav-cta { padding: 10px 16px; font-size: 13px; }
+    .nav-cta .label-full { display: none; }
+    .nav-cta-mobile-icon { display: inline-flex; }
+    .stats { padding: 40px 0; }
+    .stats-grid { gap: 24px; }
+    .stat { padding-left: 16px; }
+    .sol-grid { grid-template-columns: 1fr; }
+    .heatmap-row { grid-template-columns: 1fr; }
+    .ia-kpis { grid-template-columns: 1fr; }
+    .type-grid { grid-template-columns: 1fr; }
+    .form-card { padding: 24px 20px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .solutions, .showcase, .totens-real, .ia-section, .app-section, .owner-section, .form-section { padding: 80px 0; }
+    .show-lead { margin-bottom: 60px; }
+    .section-head { margin-bottom: 40px; }
+    .success-off::after { right: -32px; }
+    .wa-float { width: 54px; height: 54px; right: 16px; bottom: 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== NAV ========== -->
+<nav class="nav" id="nav">
+  <a href="#top" class="nav-logo" aria-label="Página inicial">
+    <span class="nav-logo-mark">EMIVE</span>
+    <span class="nav-logo-sub">Franchising<br><span>Rio de Janeiro / RJ</span></span>
+  </a>
+  <a href="#orcamento" class="nav-cta">
+    <span class="nav-cta-mobile-icon">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12h8M12 8v8"/></svg>
+    </span>
+    <span class="label-full">Orçamento grátis</span>
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+  </a>
+</nav>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="top">
+  <div class="grid-bg"></div>
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <div class="hero-eyebrow">
+          <span class="hero-eyebrow-dot"></span>
+          <span class="eyebrow">Central de monitoramento 24h · Ativa</span>
+        </div>
+        <h1>
+          Sua <span class="yellow">segurança</span><br>
+          não dorme.<br>
+          <span class="outline">A nossa</span><br>
+          também não.
+        </h1>
+        <p class="hero-sub">
+          <strong>Guilherme Fernando</strong>, Franqueado Oficial Emive no Rio de Janeiro. Mais de 30 anos de tecnologia em segurança eletrônica protegendo residências, condomínios e empresas — com inteligência artificial aplicada e resposta imediata.
+        </p>
+        <div class="hero-ctas">
+          <a href="#orcamento" class="btn-primary">
+            Fazer meu orçamento
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#solucoes" class="btn-ghost">
+            Ver soluções
+          </a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-corner tl"></span>
+        <span class="hero-corner tr"></span>
+        <span class="hero-corner bl"></span>
+        <span class="hero-corner br"></span>
+        <img src="assets/guilherme.jpg" alt="Guilherme Fernando — Franqueado Oficial Emive RJ">
+        <div class="hero-visual-badge">
+          <div class="hero-visual-badge-label">Franqueado Oficial Emive</div>
+          <div class="hero-visual-badge-name">Guilherme Fernando</div>
+          <div class="hero-visual-badge-role">Rio de Janeiro / RJ</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== STATS ========== -->
+<section class="stats">
+  <div class="wrap">
+    <div class="stats-grid">
+      <div class="stat">
+        <div class="stat-num">+30<span class="plus"></span></div>
+        <div class="stat-label">Anos de tecnologia em segurança eletrônica</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">+2<span class="plus">M</span></div>
+        <div class="stat-label">Atendimentos realizados por ano</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">+400<span class="plus">K</span></div>
+        <div class="stat-label">Clientes protegidos em todo o Brasil</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">24<span class="plus">/7</span></div>
+        <div class="stat-label">Central de monitoramento sempre ativa</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SOLUÇÕES ========== -->
+<section class="solutions" id="solucoes">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">// 01 · Ecossistema de proteção</span>
+      <h2>Soluções que <span class="yellow">funcionam</span> juntas.</h2>
+      <p>Um ecossistema completo de segurança, integrado e regionalizado. Do alarme monitorado com IA ao totem de vigilância colaborativa.</p>
+    </div>
+    <div class="sol-grid">
+      <a href="#orcamento" class="sol-card">
+        <div class="sol-num">// 001</div>
+        <div class="sol-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="24" cy="24" r="20"/><path d="M24 12v12l8 4"/></svg>
+        </div>
+        <h3>Monitoramento 24h</h3>
+        <p>Central recebe o disparo do alarme e aciona pronta resposta móvel, contatos de emergência e autoridades competentes.</p>
+      </a>
+      <a href="#orcamento" class="sol-card">
+        <div class="sol-num">// 002</div>
+        <div class="sol-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="10" width="32" height="28" rx="3"/><path d="M16 18h16M16 24h10M16 30h6"/><circle cx="36" cy="30" r="3" fill="currentColor"/></svg>
+        </div>
+        <h3>Sistema Smart</h3>
+        <p>Alarme monitorado sem fio com instalação em até 24h. Controle total pelo SuperApp Emive e inteligência artificial aplicada.</p>
+      </a>
+      <a href="#orcamento" class="sol-card">
+        <div class="sol-num">// 003</div>
+        <div class="sol-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="14" width="28" height="20" rx="3"/><path d="M34 20l8-4v16l-8-4z"/><circle cx="20" cy="24" r="4"/></svg>
+        </div>
+        <h3>Câmeras IP com IA</h3>
+        <p>Visualização em tempo real, áudio bidirecional e detecção inteligente de comportamentos suspeitos. Imagens na palma da mão.</p>
+      </a>
+      <a href="#orcamento" class="sol-card">
+        <span class="sol-card-tag">Lançamento</span>
+        <div class="sol-num">// 004</div>
+        <div class="sol-icon">
+          <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="18" y="6" width="12" height="36" rx="2"/><circle cx="24" cy="14" r="2" fill="currentColor"/><path d="M21 22h6M21 28h6M21 34h6"/></svg>
+        </div>
+        <h3>Totem Smart Vision</h3>
+        <p>Vigilância externa colaborativa com 4 câmeras analíticas, integração à Secretaria de Segurança e alertas em tempo real.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TOTEM SMART VISION (showcase) ========== -->
+<section class="showcase">
+  <div class="wrap">
+    <div class="show-lead">
+      <div class="show-lead-image">
+        <img src="assets/sistema-smart.jpg" alt="Sistema Smart Emive com Raio-X do Negócio">
+      </div>
+      <div class="show-lead-copy">
+        <span class="eyebrow">// 02 · Raio-X do Negócio</span>
+        <h2>Enxergue o seu espaço como <span class="yellow">nunca enxergou</span>.</h2>
+        <p>A tecnologia Smart Vision da Emive vai além de gravar imagens. Ela mapeia padrões de circulação, identifica áreas quentes e transforma sua câmera de segurança em ferramenta de gestão.</p>
+        <ul class="show-features">
+          <li><span class="dot"></span><div><strong>Picos de movimento</strong><span>Identifique os horários de maior fluxo no seu ponto</span></div></li>
+          <li><span class="dot"></span><div><strong>Tempo de permanência</strong><span>Entenda quanto tempo o cliente fica dentro da loja</span></div></li>
+          <li><span class="dot"></span><div><strong>Padrões de circulação</strong><span>Veja quais caminhos são mais usados no seu espaço</span></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="heatmap-row">
+      <div class="heatmap-tile">
+        <img src="assets/mapa-calor.jpg" alt="Mapa de calor das áreas mais visitadas">
+      </div>
+      <div class="heatmap-tile">
+        <img src="assets/padroes-circulacao.jpg" alt="Padrões de circulação no ambiente">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TOTENS INSTALADOS ========== -->
+<section class="totens-real">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">// 03 · Instalações reais</span>
+      <h2>Já protegendo quem confia <span class="yellow">na gente.</span></h2>
+      <p>Totens Emive integrados à Secretaria Municipal de Segurança, instalados em pontos estratégicos do comércio brasileiro.</p>
+    </div>
+    <div class="totens-grid">
+      <div class="totem-card">
+        <img src="assets/totem-verdemar.jpg" alt="Totem Emive instalado no Verdemar Supermercado">
+        <div class="totem-card-overlay">
+          <div class="totem-card-text">
+            <small>Varejo · Supermercado</small>
+            Verdemar<br>Supermercado
+          </div>
+        </div>
+      </div>
+      <div class="totem-card">
+        <img src="assets/totem-mall.jpg" alt="Totem Emive instalado no Verdemar Mall">
+        <div class="totem-card-overlay">
+          <div class="totem-card-text">
+            <small>Shopping · Mall</small>
+            Verdemar<br>Mall
+          </div>
+        </div>
+      </div>
+      <div class="totem-card">
+        <img src="assets/totem-todeschini.jpg" alt="Totem Emive instalado na loja Todeschini">
+        <div class="totem-card-overlay">
+          <div class="totem-card-text">
+            <small>Comércio · Showroom</small>
+            Todeschini
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== IA / PREVENÇÃO ========== -->
+<section class="ia-section">
+  <div class="wrap">
+    <div class="ia-wrap">
+      <div class="ia-image">
+        <img src="assets/prevencao-ia.jpg" alt="IA detectando comportamentos suspeitos em tempo real">
+      </div>
+      <div class="ia-content">
+        <span class="eyebrow">// 04 · Inteligência Artificial aplicada</span>
+        <h2>Mais que vigilância. <span class="yellow">Prevenção.</span></h2>
+        <p>A IA da Emive detecta aglomerações, comportamentos suspeitos e envia alertas em tempo real — antes que o evento aconteça. Vigilância preditiva de verdade.</p>
+        <div class="ia-kpis">
+          <div class="ia-kpi">
+            <div class="ia-kpi-num">&lt;2s</div>
+            <div class="ia-kpi-label">Tempo médio de detecção de evento suspeito</div>
+          </div>
+          <div class="ia-kpi">
+            <div class="ia-kpi-num">24/7</div>
+            <div class="ia-kpi-label">Análise de comportamento ininterrupta</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== APP ========== -->
+<section class="app-section">
+  <div class="wrap">
+    <div class="app-wrap">
+      <div class="app-content">
+        <span class="eyebrow">// 05 · SuperApp Emive</span>
+        <h2>Tudo na <span class="yellow">palma</span> da sua mão.</h2>
+        <p>Arme, desarme e visualize suas câmeras de qualquer lugar do mundo. Controle total, acesso imediato, praticidade.</p>
+        <ul class="app-bullets">
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+            <span>Armazenamento em nuvem seguro</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            <span>App com acesso remoto para múltiplos usuários</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="4"/><path d="M12 2v4M12 18v4M22 12h-4M6 12H2"/></svg>
+            <span>Totem com 4 câmeras de tecnologia analítica</span>
+          </li>
+          <li>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            <span>Botão de pânico com resposta imediata</span>
+          </li>
+        </ul>
+      </div>
+      <div class="app-image">
+        <img src="assets/app-beneficios.jpg" alt="SuperApp Emive — controle na palma da mão">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FRANQUEADO ========== -->
+<section class="owner-section">
+  <div class="wrap">
+    <div class="owner-wrap">
+      <div class="owner-image">
+        <img src="assets/guilherme.jpg" alt="Guilherme Fernando — Franqueado Oficial Emive">
+        <div class="owner-image-tag">Franqueado Oficial</div>
+      </div>
+      <div class="owner-content">
+        <span class="eyebrow">// Conheça seu franqueado</span>
+        <div class="owner-quote-mark">"</div>
+        <h2>Tranquilidade é o <span style="color:var(--brand)">bem mais valioso</span> que a gente pode oferecer.</h2>
+        <p>Sou Guilherme Fernando, Franqueado Oficial Emive no Rio de Janeiro. Trago toda a experiência de 30 anos da maior rede de segurança eletrônica do Brasil para proteger o que você construiu — com atendimento próximo, suporte regionalizado e tecnologia de ponta.</p>
+        <p>Minha missão é simples: entregar segurança de verdade para famílias e empresas cariocas. Com a mesma dedicação e o mesmo padrão de qualidade em cada cliente.</p>
+        <div class="owner-signature">
+          <div class="owner-signature-name">Guilherme Fernando</div>
+          <div class="owner-signature-role">Franqueado Oficial Emive · RJ</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FORMULÁRIO DE ORÇAMENTO ========== -->
+<section class="form-section" id="orcamento">
+  <div class="wrap">
+    <div class="form-container">
+      <div class="form-header">
+        <span class="eyebrow">// Orçamento personalizado · 6 etapas</span>
+        <h2>Monte seu orçamento em <span class="yellow">2 minutos.</span></h2>
+        <p>Responda algumas perguntas e receba uma proposta feita sob medida para o seu espaço — com <strong style="color:var(--brand)">50% OFF na taxa de instalação</strong>.</p>
+      </div>
+
+      <div class="form-card">
+        <div class="progress-wrap" id="progressWrap">
+          <div class="progress-labels">
+            <span id="stepLabel">Etapa 1 de 6</span>
+            <span id="percentLabel" class="done">0% Concluído</span>
+          </div>
+          <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+        </div>
+
+        <!-- STEP 1 · nome -->
+        <div class="step active" data-step="1">
+          <h3>Olá! Como posso te <span class="yellow">chamar?</span></h3>
+          <p class="step-sub">Para personalizar seu orçamento</p>
+          <div class="input-group">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            <input type="text" id="f_nome" placeholder="Seu nome completo" autocomplete="name" />
+          </div>
+          <div class="input-error" id="err_nome"></div>
+          <div class="form-actions">
+            <button class="form-back" disabled>← Voltar</button>
+            <button class="form-next" data-next="2">Avançar →</button>
+          </div>
+        </div>
+
+        <!-- STEP 2 · tipo -->
+        <div class="step" data-step="2">
+          <h3>O que você quer <span class="yellow">proteger?</span></h3>
+          <p class="step-sub">Escolha o tipo de propriedade</p>
+          <div class="type-grid">
+            <button class="type-card" data-value="Residência">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l9-9 9 9M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>
+              <div class="type-card-label">Residência</div>
+            </button>
+            <button class="type-card" data-value="Condomínio">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="8" height="16"/><rect x="13" y="9" width="8" height="12"/><path d="M5 9h2M5 13h2M5 17h2M15 13h2M15 17h2"/></svg>
+              <div class="type-card-label">Condomínio</div>
+            </button>
+            <button class="type-card" data-value="Empresa">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="14"/><path d="M8 21V7M16 21V7M8 11h8M8 15h8M10 3h4l2 4H8z"/></svg>
+              <div class="type-card-label">Empresa</div>
+            </button>
+          </div>
+          <div class="input-error" id="err_tipo"></div>
+          <div class="form-actions">
+            <button class="form-back" data-back="1">← Voltar</button>
+            <button class="form-next" data-next="3" disabled>Avançar →</button>
+          </div>
+        </div>
+
+        <!-- STEP 3 · local -->
+        <div class="step" data-step="3">
+          <h3>Onde deseja a <span class="yellow">instalação?</span></h3>
+          <p class="step-sub">Para localizarmos a equipe mais próxima</p>
+          <div class="input-stack">
+            <div class="input-group">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <select id="f_estado">
+                <option value="">Selecione o Estado...</option>
+                <option value="RJ" selected>Rio de Janeiro (RJ)</option>
+                <option value="SP">São Paulo (SP)</option>
+                <option value="MG">Minas Gerais (MG)</option>
+                <option value="ES">Espírito Santo (ES)</option>
+                <option value="Outro">Outro estado</option>
+              </select>
+            </div>
+            <div class="input-group">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M9 3v18M3 9h6M3 15h6"/></svg>
+              <input type="text" id="f_cidade" placeholder="Digite para pesquisar a cidade..." autocomplete="address-level2" />
+            </div>
+          </div>
+          <div class="input-error" id="err_local"></div>
+          <div class="form-actions">
+            <button class="form-back" data-back="2">← Voltar</button>
+            <button class="form-next" data-next="4">Avançar →</button>
+          </div>
+        </div>
+
+        <!-- STEP 4 · whats -->
+        <div class="step" data-step="4">
+          <h3>Qual seu <span class="yellow">WhatsApp?</span></h3>
+          <p class="step-sub">Para um contato mais ágil sobre o orçamento</p>
+          <div class="input-group">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <input type="tel" id="f_whats" placeholder="+55 (DDD) 99999-9999" autocomplete="tel" maxlength="20" />
+          </div>
+          <div class="input-error" id="err_whats"></div>
+          <div class="form-actions">
+            <button class="form-back" data-back="3">← Voltar</button>
+            <button class="form-next" data-next="5">Avançar →</button>
+          </div>
+        </div>
+
+        <!-- STEP 5 · email -->
+        <div class="step" data-step="5">
+          <h3>Qual seu melhor <span class="yellow">e-mail?</span></h3>
+          <p class="step-sub">Enviaremos os detalhes do orçamento por lá</p>
+          <div class="input-group">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 6l-10 7L2 6"/></svg>
+            <input type="email" id="f_email" placeholder="exemplo@email.com" autocomplete="email" />
+          </div>
+          <div class="input-error" id="err_email"></div>
+          <div class="form-actions">
+            <button class="form-back" data-back="4">← Voltar</button>
+            <button class="form-next" data-next="6">Avançar →</button>
+          </div>
+        </div>
+
+        <!-- STEP 6 · sucesso -->
+        <div class="step" data-step="6">
+          <div class="success">
+            <span class="success-tag">✓ Análise concluída</span>
+            <div class="success-headline">Você recebeu</div>
+            <div class="success-off">50%</div>
+            <div class="success-desc">Na taxa da instalação</div>
+            <p class="success-text">
+              Garanta seu desconto agora falando direto com <strong style="color:var(--ink)">Guilherme Fernando</strong>, seu Franqueado Oficial Emive no Rio de Janeiro.
+            </p>
+            <div class="success-phone">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +55 (21) 96642-6657
+            </div>
+            <a href="#" class="success-cta" id="waFinalBtn">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              Fale com o especialista agora
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="nav-logo-mark">EMIVE</span>
+          <span class="nav-logo-sub">Franchising<br><span>Rio de Janeiro / RJ</span></span>
+        </div>
+        <p>Tecnologia, expertise e dedicação para proteger o que é mais importante para você, 24 horas por dia.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Soluções</h4>
+        <ul>
+          <li><a href="#orcamento">Monitoramento 24h</a></li>
+          <li><a href="#orcamento">Sistema Smart</a></li>
+          <li><a href="#orcamento">Câmeras com IA</a></li>
+          <li><a href="#orcamento">Totem Smart Vision</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Fale com o franqueado</h4>
+        <ul>
+          <li><a href="https://wa.me/5521966426657?text=Ol%C3%A1%20Guilherme%2C%20vim%20pelo%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20a%20Emive." target="_blank" rel="noopener">WhatsApp (21) 96642-6657</a></li>
+          <li><a href="#orcamento">Orçamento online</a></li>
+          <li><a href="https://www.emive.com.br" target="_blank" rel="noopener">Site oficial Emive</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Atendimento</h4>
+        <ul>
+          <li>Rio de Janeiro / RJ</li>
+          <li>Atendimento 24h</li>
+          <li>Suporte regionalizado</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Emive Franchising RJ · Guilherme Fernando. Todos os direitos reservados.</span>
+      <span>Powered by Emive Segurança Eletrônica · +30 anos</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ========== WHATSAPP FLOAT ========== -->
+<a href="https://wa.me/5521966426657?text=Ol%C3%A1%20Guilherme%2C%20vim%20pelo%20site%20e%20gostaria%20de%20falar%20sobre%20seguran%C3%A7a%20eletr%C3%B4nica." class="wa-float" target="_blank" rel="noopener" aria-label="Falar no WhatsApp com Guilherme Fernando">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<script>
+  // ——— nav shrink on scroll
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // ——— FORM MULTI-STEP
+  const GUILHERME_PHONE = '5521966426657';
+  const state = { nome: '', tipo: '', estado: 'RJ', cidade: '', whats: '', email: '' };
+  const totalSteps = 6;
+  // progresso (mesmos % do form oficial da emive: 0 · 17 · 33 · 50 · 67 · 95)
+  const progressPct = { 1: 0, 2: 17, 3: 33, 4: 50, 5: 67, 6: 95 };
+
+  const stepsEls = document.querySelectorAll('.step');
+  const progressFill = document.getElementById('progressFill');
+  const stepLabel = document.getElementById('stepLabel');
+  const percentLabel = document.getElementById('percentLabel');
+  let current = 1;
+
+  function showStep(n) {
+    stepsEls.forEach(s => s.classList.toggle('active', +s.dataset.step === n));
+    current = n;
+    const p = progressPct[n];
+    progressFill.style.width = p + '%';
+    stepLabel.textContent = n === 6 ? 'Tudo pronto' : `Etapa ${n} de ${totalSteps}`;
+    percentLabel.textContent = p + '% Concluído';
+    // foca input do step
+    setTimeout(() => {
+      const el = document.querySelector(`.step.active input, .step.active select`);
+      if (el && n !== 6 && n !== 2) el.focus({ preventScroll: true });
+    }, 300);
+  }
+
+  function setError(id, msg) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = msg || '';
+  }
+
+  function validateStep(n) {
+    if (n === 1) {
+      const v = document.getElementById('f_nome').value.trim();
+      if (v.length < 2) { setError('err_nome', 'Digite seu nome completo'); return false; }
+      state.nome = v; setError('err_nome', ''); return true;
+    }
+    if (n === 2) {
+      if (!state.tipo) { setError('err_tipo', 'Escolha uma opção'); return false; }
+      setError('err_tipo', ''); return true;
+    }
+    if (n === 3) {
+      const estado = document.getElementById('f_estado').value;
+      const cidade = document.getElementById('f_cidade').value.trim();
+      if (!estado || !cidade) { setError('err_local', 'Informe estado e cidade'); return false; }
+      state.estado = estado; state.cidade = cidade; setError('err_local', ''); return true;
+    }
+    if (n === 4) {
+      const v = document.getElementById('f_whats').value.replace(/\D/g, '');
+      if (v.length < 10) { setError('err_whats', 'WhatsApp inválido'); return false; }
+      state.whats = document.getElementById('f_whats').value.trim();
+      setError('err_whats', ''); return true;
+    }
+    if (n === 5) {
+      const v = document.getElementById('f_email').value.trim();
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) { setError('err_email', 'E-mail inválido'); return false; }
+      state.email = v; setError('err_email', ''); return true;
+    }
+    return true;
+  }
+
+  // cards de tipo (step 2)
+  document.querySelectorAll('.type-card').forEach(card => {
+    card.addEventListener('click', () => {
+      document.querySelectorAll('.type-card').forEach(c => c.classList.remove('selected'));
+      card.classList.add('selected');
+      state.tipo = card.dataset.value;
+      document.querySelector('.step[data-step="2"] .form-next').disabled = false;
+    });
+  });
+
+  // next buttons
+  document.querySelectorAll('.form-next').forEach(btn => {
+    btn.addEventListener('click', () => {
+      if (!validateStep(current)) return;
+      const next = +btn.dataset.next;
+      showStep(next);
+      // depois da validação do step 5, dispara whats
+      if (next === 6) {
+        sendToWhats();
+      }
+    });
+  });
+
+  // back buttons
+  document.querySelectorAll('.form-back').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const back = +btn.dataset.back;
+      if (back) showStep(back);
+    });
+  });
+
+  // enter p/ avançar
+  document.querySelectorAll('.input-group input').forEach(inp => {
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        const nextBtn = document.querySelector(`.step[data-step="${current}"] .form-next`);
+        if (nextBtn && !nextBtn.disabled) nextBtn.click();
+      }
+    });
+  });
+
+  // máscara simples whats
+  const whatsInput = document.getElementById('f_whats');
+  whatsInput.addEventListener('input', e => {
+    let v = e.target.value.replace(/\D/g, '').slice(0, 13);
+    if (v.startsWith('55')) v = v.slice(2);
+    let out = '';
+    if (v.length > 0) out = '+55 ';
+    if (v.length > 0) out += '(' + v.slice(0, 2);
+    if (v.length >= 2) out += ') ';
+    if (v.length > 2 && v.length <= 6) out += v.slice(2);
+    else if (v.length > 6) out += v.slice(2, 7) + '-' + v.slice(7);
+    e.target.value = out.trim();
+  });
+
+  // monta mensagem e dispara ao chegar no step 6
+  function buildWhatsMessage() {
+    return (
+      `Olá Guilherme! Fiz meu orçamento no site 🛡️%0A%0A` +
+      `👤 *Nome:* ${encodeURIComponent(state.nome)}%0A` +
+      `🏠 *Tipo:* ${encodeURIComponent(state.tipo)}%0A` +
+      `📍 *Local:* ${encodeURIComponent(state.cidade + ' / ' + state.estado)}%0A` +
+      `📱 *WhatsApp:* ${encodeURIComponent(state.whats)}%0A` +
+      `📧 *E-mail:* ${encodeURIComponent(state.email)}%0A%0A` +
+      `Gostaria de garantir meu *50%25 OFF na taxa de instalação*. Pode me atender?`
+    );
+  }
+
+  function sendToWhats() {
+    const url = `https://wa.me/${GUILHERME_PHONE}?text=${buildWhatsMessage()}`;
+    document.getElementById('waFinalBtn').setAttribute('href', url);
+    // abre automaticamente o WhatsApp numa nova aba
+    setTimeout(() => {
+      try { window.open(url, '_blank', 'noopener'); } catch(_) {}
+    }, 600);
+  }
+
+  // ——— reveal on scroll (sutil)
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+        io.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.sol-card, .totem-card, .ia-kpi, .stat, .heatmap-tile').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity .7s ease, transform .7s ease';
+    io.observe(el);
+  });
+
+  // inicializa
+  showStep(1);
+</script>
+</body>
+</html>
